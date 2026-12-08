@@ -1,0 +1,118 @@
+/* 
+Fuentes y texto:
+    Color
+    Font-size
+    Text-align
+    font-family
+    font-weight
+    letter-spacing
+    word-spacing
+
+    text-decoration: subrayados,sobrerayados, tachados
+    text-shadow:sombras de texto
+    font-style:
+
+    Box modeling: propiedades que manejan las cajas de los elementos
+    backround-color
+
+
+    dotted:punteado
+    wavy:ondulado
+    dashed: rayado
+    double
+*/
+
+/* Selector universal, llama a todos los elementos de la pagina */
+/* Normalizacion del CSS */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.title{
+   /*   text-decoration: 1px solid rgb(197, 8, 8) line-through; */
+
+   /* EL ORDEN DE LOS VALORES ES FIJO */
+   /* text shadow generator: para crearlo */
+   /*           x   y   blur  color   */
+   /* text-shadow: 0px 0px 10px black; */
+  
+   /* font-family: sans-serif;
+   background-color: black;
+   color: white;
+   text-shadow: 0px 0px 5px rgb(95, 26, 207);
+   font-style: normal */
+
+
+}
+
+.caja{
+    /* el ancho de la caja */
+    width: 200px;
+    /* El alto de la caja */
+    height: 200px;
+    
+
+
+/* 
+Cuando seteamos ancho y alto ese ancho y alto es hacia la caja del contenido
+*/
+    background-color: red;
+    display: block;
+    /* 
+    padding:
+    10px (todos los lados)
+    10px 20px (vertical, horizontal)
+    10px 20px 30px (arriba, horizontal, abajo)
+    10px 20px 30px 40px (arriba, derecha, abajo, izquierda)
+    */
+    padding: 10px 20px 30px 40px;
+    border: 4px solid black;
+    margin-left: 20px;
+
+    border-radius: 30px;
+    box-shadow: 0px 0 10px 0px black;
+}
+
+
+body{
+    background-color: rgb(121, 28, 28);
+}
+/* box shadow generator pagina */
+/* 
+En css los elementos pueden ser:
+en linea (inline)
+    -NO permite modificar dimensiones (ancho y alto)
+-ocupa solo su contenido
+-permite alineamiento (un elemento al lado del otro si hay espacio
+ 
+        EJEMPLO: a, span, label
+
+en bloque (block)
+    -permite modificar dimensiones (ancho y alto)
+-ocupa todo un bloque
+
+        EJEMPLO: div, h1...h6, tags-semanticos, form, p
+
+en linea y en bloque (inline-block)
+-permite alineamiento (un elemento al lado del otro si hay espacio
+-permite modificar dimensiones (ancho y alto)
+
+     EJEMPLO: img, button, input, textarea, video, iframes
+
+
+Por defecto cada elemento debe ser alguno de estas 3 categorias
+*/
+
+a{ width: 100px;
+    height: 100px;
+    background-color: red;
+
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    display: block;
+}
